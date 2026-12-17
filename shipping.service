@@ -4,8 +4,8 @@ Description=Shipping Service
 [Service]
 User=roboshop
 // highlight-start
-Environment=CART_ENDPOINT=cart.msgd.fun:8080
-Environment=DB_HOST=mysql.msgd.fun
+Environment=CART_ENDPOINT=cart.sivaaiops.online:8080
+Environment=DB_HOST=mysql.sivaaiops.online
 // highlight-end
 ExecStart=/bin/java -jar /app/shipping.jar
 SyslogIdentifier=shipping

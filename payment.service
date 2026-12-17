@@ -5,11 +5,11 @@ Description=Payment Service
 User=root
 WorkingDirectory=/app
 // highlight-start
-Environment=CART_HOST=cart.msgd.fun
+Environment=CART_HOST=cart.sivaaiops.online
 Environment=CART_PORT=8080
-Environment=USER_HOST=user.msgd.fun
+Environment=USER_HOST=user.sivaaiops.online
 Environment=USER_PORT=8080
-Environment=AMQP_HOST=rabbitmq.msgd.fun
+Environment=AMQP_HOST=rabbitmq.sivaaiops.online
 // highlight-end
 Environment=AMQP_USER=roboshop
 Environment=AMQP_PASS=roboshop123
